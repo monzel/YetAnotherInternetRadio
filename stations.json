@@ -88,6 +88,10 @@
     "name": "BayernHeimat",
     "stream": "https://streams.br.de/brheimat_2.m3u",
     "image": "https://raw.githubusercontent.com/monzel/YetAnotherInternetRadio/refs/heads/main/images/bayernheimat.bin"
+  },
+  {
+    "name": "WBGO",
+    "stream": "https://ais-sa8.cdnstream1.com/3629_64.aac",
+    "image": "https://raw.githubusercontent.com/monzel/YetAnotherInternetRadio/refs/heads/main/images/wbgo.bin"
   }
-  
 ]
