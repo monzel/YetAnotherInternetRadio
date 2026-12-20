@@ -83,8 +83,11 @@
     "name": "ALEXRadio",
     "stream": "https://alex-radio.rosebud-media.de:8443/alex-radio",
     "image": "https://raw.githubusercontent.com/monzel/YetAnotherInternetRadio/refs/heads/main/images/alexradio.bin"
+  },
+  {
+    "name": "BayernHeimat",
+    "stream": "https://streams.br.de/brheimat_2.m3u",
+    "image": "https://raw.githubusercontent.com/monzel/YetAnotherInternetRadio/refs/heads/main/images/bayernheimat.bin"
   }
-
-  
   
 ]
